@@ -39,3 +39,24 @@
 
 # debug information files
 *.dwo
+
+# macOS
+.DS_Store
+
+# CMake / CTest build artifacts
+build/
+**/build/
+CMakeFiles/
+**/CMakeFiles/
+CMakeCache.txt
+**/CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+**/Testing/
+install_manifest.txt
+compile_commands.json
+
+# VS Code (keep shared task definitions)
+**/.vscode/*
+!sa-annealing/.vscode/tasks.json
